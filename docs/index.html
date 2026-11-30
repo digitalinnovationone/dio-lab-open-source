@@ -127,14 +127,23 @@
                     contribuição
                 </a> 😉🚀.
             </p>
-            <form id="searchForm">
-                <input type="text" id="searchInput" placeholder="username" value="falvojr" minlength="3" maxlength="39">
-                <button type="submit" id="searchButton">
-                    <span>Ver Perfil</span>
-                    <i class="bi bi-github"></i>
-                </button>
-            </form>
-        </section>
+        <form id="searchForm">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Digite o nome de usuário"
+                minlength="1"
+                maxlength="39"
+                required
+    >   
+
+            <button type="submit" id="searchButton">
+                <span>Buscar perfil</span>
+                <i class="bi bi-github"></i>
+            </button>
+        </form>
+
+        <div id="searchResults" aria-live="polite"></div>
 
         <section id="materiais">
             <h2>Materiais de Apoio</h2>
