@@ -110,13 +110,13 @@ Acredito que a tecnologia pode gerar impactos positivos quando aplicada para res
   &nbsp;&nbsp;<strong>Contato</strong>
 </h2>
 
-<a href="https://discord.gg/TQVnRKSb">
+<a href="">
   <img src="https://img.shields.io/badge/Discord-08192D?style=for-the-badge&logo=discord&logoColor=5BC0EB" alt="Discord" />
 </a>
-<a href="https://www.linkedin.com/in/alcenir-g-costa/">
+<a href="https://www.linkedin.com/in/jos%C3%A9-henrique-bessi-wolkers-07623936b/">
   <img src="https://img.shields.io/badge/LinkedIn-08192D?style=for-the-badge&logo=linkedin&logoColor=5BC0EB" alt="LinkedIn" />
 </a>
-<a href="mailto:alcenir.g.costa@gmail.com">
+<a href="mailto:bessi.wolkers@gmail.com">
   <img src="https://img.shields.io/badge/E--mail-08192D?style=for-the-badge&logo=gmail&logoColor=5BC0EB" alt="E-mail" />
 </a>
 <a href="https://www.instagram.com/zetywolkers/">
