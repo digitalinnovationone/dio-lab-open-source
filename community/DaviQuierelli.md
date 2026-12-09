@@ -1,6 +1,6 @@
 # Davi Quierelli
 ## Sobre mim
-Professor de na área de tecnologia com mais de 20 anos de experiência.
+Professor na área de tecnologia com mais de 20 anos de experiência.
 
 ## Skills
 ![PHP](https://img.shields.io/badge/php-000?style=for-the-badge&logo=php)
