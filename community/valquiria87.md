@@ -1,107 +1,85 @@
-# Valquiria Ribeiro Coelho
+# Hi, I'm Valquiria! 👋
 
-### AI Automation & Integration Developer | Python · n8n · APIs · AI Agents
+### AI Automation & Integration Developer | Building practical solutions with AI and technology
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/AI_Automation-6C63FF?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/AI_Automation-6C63FF?style=for-the-badge\&logo=openai\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Automation-n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white](https://img.shields.io/badge/Automation-n8n-EA4B71?style=for-the-badge\&logo=n8n\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Cloud-Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white](https://img.shields.io/badge/Cloud-Microsoft_Azure-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)" /> \</p>
+I'm a technology enthusiast focused on **AI automation, integrations, and software development**. I enjoy exploring how technology can solve real-world problems and improve everyday workflows.
+
+I'm continuously developing my skills through hands-on projects, certifications, and practical learning experiences.
 
 ---
 
-## Professional Profile
+### 🚀 About Me
 
-Technology enthusiast focused on **Artificial Intelligence, Intelligent Automation and Software Integration**, developing practical solutions that connect APIs, data, cloud services and AI-powered workflows.
+- 🤖 Focused on AI automation, AI agents, and intelligent integrations.
+- 🔗 Learning and building with APIs, webhooks, and automation workflows.
+- ☁️ Exploring cloud technologies and data solutions.
+- 💻 Building practical projects to strengthen my development skills.
+- 📚 Committed to continuous learning and professional growth.
 
-My approach combines technical learning, experimentation and hands-on development, with a strong interest in building solutions that solve real-world problems.
+---
 
-I am continuously expanding my knowledge in software engineering, AI agents, automation architectures and cloud technologies, translating concepts into functional projects and practical implementations.
-
-**My technical interests include:**
-
-- Intelligent automation and AI-powered workflows.
-- AI agents and generative AI applications.
-- REST APIs, webhooks and system integration.
-- Backend development and data management.
-- Cloud computing and AI services.
-- Open-source collaboration and continuous learning.
-
-## Technical Skills & Technologies
+### 🛠️ Technical Skills & Technologies
 
 **Programming & Development**
 
-
-
-
-\
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **AI & Automation**
 
-
-
-\
-
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-6C47FF?style=for-the-badge)
+![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge)
+![Webhooks](https://img.shields.io/badge/Webhooks-555555?style=for-the-badge)
 
 **Cloud, Data & Integration**
 
-
-
-
-\
-
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 **Development Tools**
 
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
+---
 
-\
+### 💡 Featured Projects
 
+**[Core Finance](https://github.com/valquiria87/core-finance)**
 
-## Featured Projects
+A finance application built with Next.js and Supabase, featuring integration with the Plaid Sandbox environment.
 
-### 1. Core Finance
+**[Geo Explorer](https://github.com/valquiria87/geo-explorer)**
 
+A Python project exploring geographic data and integrations using Streamlit and MCP.
 
+**[Carbon Calculator](https://github.com/valquiria87/carbon-calculator)**
 
-Full-stack financial application developed with Next.js and Supabase, exploring financial data integration through Plaid Sandbox.
+A web application designed to calculate and explore carbon emissions.
 
-**Technologies:** TypeScript, Next.js, Supabase, PostgreSQL and API Integration.
+---
 
-### 2. Geo Explorer
+### 📊 GitHub Statistics
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=valquiria87&show_icons=true&theme=transparent&hide_border=true)
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=valquiria87&layout=compact&theme=transparent&hide_border=true)
 
-Interactive technical exploration project focused on presenting technical competencies through a Streamlit application and MCP integration.
+![GitHub Streak](https://streak-stats.demolab.com/?user=valquiria87&theme=transparent&hide_border=true)
 
-**Technologies:** Python, Streamlit and MCP.
+---
 
-### 3. Carbon Calculator
+### 📫 Let's Connect
 
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/valquiria87)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 
-Web application designed to calculate and explore carbon emissions, combining software development and environmental awareness.
-
-**Technologies:** Web Development and GitHub Pages.
-
-## Continuous Learning
-
-Currently investing in professional development through technical programs, certifications and hands-on projects.
-
-Areas of study:
-
-- Artificial Intelligence and Generative AI.
-- AI Agents and intelligent automation.
-- Python development and API integration.
-- Microsoft Azure and cloud architecture.
-- Data engineering and database technologies.
-- Git, GitHub and open-source collaboration.
-
-## GitHub Analytics
-
-\<p align="center">   \<img height="165em" src="[https://github-readme-stats.vercel.app/api?username=valquiria87&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=valquiria87\&show_icons=true\&theme=transparent\&hide_border=true\&include_all_commits=true)" />   \<img height="165em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=valquiria87&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=valquiria87\&layout=compact\&theme=transparent\&hide_border=true)" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com/?user=valquiria87&theme=transparent&hide_border=true](https://streak-stats.demolab.com/?user=valquiria87\&theme=transparent\&hide_border=true)" /> \</p>
-
-## Let's Connect
-
-\<p align="center">   \<a href="[https://github.com/valquiria87](https://github.com/valquiria87)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
-
-\<p align="center">   \<i>Building solutions, exploring possibilities and turning ideas into technology.\</i> \</p>
+*Always learning, building, and exploring new possibilities with technology.*
