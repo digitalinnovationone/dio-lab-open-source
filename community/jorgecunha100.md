@@ -1,132 +1,107 @@
-\# Jorge Cunha
+﻿# Jorge Cunha
 
 
 
-\## Sobre mim
+## Sobre mim
 
 
 
-Servidor público da Secretaria de Estado de Saúde
+Servidor público da Secretaria de Estado de Saúde de Mato Grosso, atuando na área de análise de dados, com foco em **Business Intelligence (BI)**.
 
-de Mato Grosso, atuando na área de análise de dados,
 
-com foco em \*\*Business Intelligence (BI)\*\*.
 
+Possuo experiência no desenvolvimento de dashboards, automação de relatórios, tratamento e manipulação de dados utilizando Python, além de consultas e otimização de dados com SQL Server.
 
 
-Possuo experiência no desenvolvimento de dashboards,
 
-automação de relatórios, tratamento e manipulação
+## Habilidades técnicas
 
-de dados utilizando Python, além de consultas e
 
-otimização de dados com SQL Server.
 
+- SQL Server
 
+- Power BI
 
-\## Habilidades técnicas
+- DAX
 
+- Python
 
+- ETL e transformação de dados
 
-\- SQL Server
+- Automação de processos
 
-\- Power BI
 
-\- DAX
 
-\- Python
+## Atualmente estudando
 
-\- ETL e transformação de dados
 
-\- Automação de processos
 
+Estou direcionando minha formação para **Data Engineering e Analytics Engineering**, com foco em:
 
 
-\## Atualmente estudando
 
+- Fundamentos de Python
 
+- SQL avançado
 
-Estou direcionando minha formação para
+- Git e GitHub
 
-\*\*Data Engineering e Analytics Engineering\*\*,
+- Modelagem de dados
 
-com foco em:
+- Pipelines de dados
 
 
 
-\- Fundamentos de Python
+---
 
-\- SQL avançado
 
-\- Git e GitHub
 
-\- Modelagem de dados
+## About me
 
-\- Pipelines de dados
 
 
+Public servant at the Mato Grosso State Health Department, working in data analysis with a focus on **Business Intelligence (BI)**.
 
-\---
 
 
+I have experience in dashboard development, report automation, data processing with Python, and SQL Server queries and optimization.
 
-\## About me
 
 
+## Technical skills
 
-Public servant at the Mato Grosso State Health
 
-Department, working in data analysis with a focus
 
-on \*\*Business Intelligence (BI)\*\*.
+- SQL Server
 
+- Power BI
 
+- DAX
 
-I have experience in dashboard development,
+- Python
 
-report automation, data processing with Python,
+- ETL and data transformation
 
-and SQL Server queries and optimization.
+- Process automation
 
 
 
-\## Technical skills
+## Currently learning
 
 
 
-\- SQL Server
+I am pursuing a career in **Data Engineering and Analytics Engineering**, focusing on:
 
-\- Power BI
 
-\- DAX
 
-\- Python
+- Python fundamentals
 
-\- ETL and data transformation
+- Advanced SQL
 
-\- Process automation
+- Git and GitHub
 
+- Data modeling
 
+- Data pipelines
 
-\## Currently learning
-
-
-
-I am pursuing a career in
-
-\*\*Data Engineering and Analytics Engineering\*\*,
-
-focusing on:
-
-
-
-\- Python fundamentals
-
-\- Advanced SQL
-
-\- Git and GitHub
-
-\- Data modeling
-
-\- Data pipelines
 
