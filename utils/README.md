@@ -166,8 +166,8 @@
 
 
 ## Links Úteis
-- [Guia sobre Markdown do GitHub](https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github) - Um guia do GitHub que ensina como escrever e formatar textos no GitHub usando a linguagem Markdown.
-- [Onde encontrar Badges legais para o seu Perfil](https://github.com/Ileriayo/markdown-badges#markdown-badges)
+- [Guia sobre Markdown do GitHub](https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
+- [Onde encontrar Badges legais para o seu Perfil](https://github.com/Ileriayo/markdown-badges#markdown-badges) 
 - [Gerador automático de Readme para GitHub](https://rahuldkjain.github.io/gh-profile-readme-generator/)
 - [Awesome README](https://github.com/matiassingers/awesome-readme) - Uma coleção de READMEs incríveis para inspiração.
 - [Canva: Design Gráfico Online](https://www.canva.com/) - Crie imagens e gráficos personalizados para o seu perfil.
