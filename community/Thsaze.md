@@ -1,18 +1,8 @@
 # Thales Melo
 
-Olá! Sou Thales Melo, da área de Gestão de Tecnologia da Informação, com interesse em dados e em como a tecnologia pode apoiar decisões e melhorar processos.
+Gestão de TI.
 
-## Áreas de interesse
+Interesses: dados, SQL e Power BI.
 
-- Gestão de TI
-- Análise de dados
-- SQL
-- Power BI
+GitHub: [Thsaze](https://github.com/Thsaze)
 
-## Sobre mim
-
-Estou desenvolvendo minhas habilidades em dados, com foco em SQL e Power BI, e buscando evoluir continuamente por meio de estudos, projetos práticos e contribuições open source.
-
-## Conecte-se comigo
-
-- GitHub: [Thsaze](https://github.com/Thsaze)
