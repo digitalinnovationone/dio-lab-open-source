@@ -1,49 +1,22 @@
-# Leonardo Ruoso Vendramini
+# Leorv
 
-Sou graduado em Engenharia da Computação pela UNIVESP (Universidade Virtual do Estado de São Paulo) e sou apaixonado por tecnologia em geral.
+Olá! Eu sou o Leorv e ajudo a Eli nos tutoriais de Git e GitHub.
+## Conecte-se comigo
 
-Gosto de me exercitar, ir à academia e nas horas vagas assistir séries.
+[![GitHub](https://img.shields.io/badge/GitHub-0a1f5c?style=for-the-badge&logo=github&logoColor=fff)](https://github.com/LeonardoRocha01)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a1f5c?style=for-the-badge&logoColor=fff)](https://www.linkedin.com/in/leonardo-rocha-283a84225)
 
-- 📢 Contact: leonardo_vendramini@hotmail.com
+## Habilidades
 
-  ## My skills
+[![GitHub](https://img.shields.io/badge/GitHub-0a1f5c?style=for-the-badge&logo=github&logoColor=fff)](https://docs.github.com/)
+[![Git](https://img.shields.io/badge/Git-0a1f5c?style=for-the-badge&logo=git&logoColor=fff)](https://git-scm.com/doc)
+[![Java](https://img.shields.io/badge/Java-0a1f5c?style=for-the-badge&logo=openjdk&logoColor=fff)](https://docs.oracle.com/en/java/)
+[![Spring Boot](https://img.shields.io/badge/Spring_Boot-0a1f5c?style=for-the-badge&logo=springboot&logoColor=fff)](https://spring.io/projects/spring-boot)
 
-  <div>
-   Main: <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white">
-  </div>
-  <div><p>I have ease with:</p>
-    <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white">
-    <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white">
-    <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white">
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white">
-    <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white">
-    <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-    <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white">
-    <img src="https://img.shields.io/badge/HTML-239120?style=for-the-badge&logo=html5&logoColor=white">
-    <img src="https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white">
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-    <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white">
-    <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white">
-    <img src="https://img.shields.io/badge/firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black">
-    <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white">
-    <img src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white">
-    <img src="https://img.shields.io/badge/IBM_Cloud-563D7C?style=for-the-badge&logo=ibm&logoColor=white">  
-    <img src="https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white">
-  </div>
+## GitHub Stats
 
-  ### Social
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=LeonardoRocha01&theme=transparent&bg_color=0a1f5c&border_color=fff&show_icons=true&icon_color=fff&title_color=fff&text_color=fff&hide_title=true&hide=stars)
 
-  <div>
-  <a href="https://www.facebook.com/leonardovendramini/">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white">
-  </a>
-    <a href="https://www.instagram.com/leonardoruosovendramini/">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-    </a>
-    <a href="https://www.linkedin.com/in/leonardo-ruoso-vendramini-642aaa47/">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-    </a>
-    <a href="https://www.youtube.com/channel/UCj3V_LZfYLeeWdBImAWddhA">
-      <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
-    </a>
-  </div>
+## Minhas Contribuições
+
+[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=LeonardoRocha01&repo=dio-lab-open-source&bg_color=0a1f5c&border_color=fff&show_icons=true&icon_color=fff&title_color=fff&text_color=fff)](https://github.com/LeonardoRocha01/dio-lab-open-source)
