@@ -90,7 +90,7 @@ Se você também gosta de tecnologia, desenvolvimento e troca de conhecimento, s
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SEU_USUARIO)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabrielthiagobr)
 
 </div>
 
